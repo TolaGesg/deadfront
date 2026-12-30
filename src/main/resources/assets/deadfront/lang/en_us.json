@@ -1,0 +1,8 @@
+{
+  "itemGroup.deadfront": "Dead Front",
+  "entity.deadfront.miner_zombie": "Miner Breacher",
+  "entity.deadfront.miasma_carrier": "Miasma Carrier",
+  "entity.deadfront.miasma_cloud": "Miasma Cloud",
+  "item.deadfront.miner_zombie_spawn_egg": "Miner Breacher Spawn Egg",
+  "item.deadfront.miasma_carrier_spawn_egg": "Miasma Carrier Spawn Egg"
+}

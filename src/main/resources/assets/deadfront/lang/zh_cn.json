@@ -1,0 +1,8 @@
+{
+  "itemGroup.deadfront": "亡骸战线",
+  "entity.deadfront.miner_zombie": "矿工破拆尸",
+  "entity.deadfront.miasma_carrier": "瘴气载体尸",
+  "entity.deadfront.miasma_cloud": "局部浓瘴云",
+  "item.deadfront.miner_zombie_spawn_egg": "矿工破拆尸刷怪蛋",
+  "item.deadfront.miasma_carrier_spawn_egg": "瘴气载体尸刷怪蛋"
+}
